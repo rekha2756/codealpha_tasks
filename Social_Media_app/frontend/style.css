@@ -1,0 +1,63 @@
+body{
+    background:#f4f7fb;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.auth-body{
+    background:linear-gradient(135deg,#0d6efd,#4f46e5);
+}
+
+.card{
+    border-radius:20px;
+}
+
+textarea{
+    resize:none;
+}
+
+.post-card{
+    border:none;
+    border-radius:20px;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.post-card:hover{
+    transform:translateY(-3px);
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.profile-avatar{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#0d6efd;
+    color:white;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.profile-card{
+    max-width:700px;
+    margin:auto;
+}
+
+.action-btn{
+    border-radius:50px;
+}

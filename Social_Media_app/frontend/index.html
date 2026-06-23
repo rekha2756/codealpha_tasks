@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SocialConnect</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold">SocialConnect</a>
+
+        <div>
+            <a href="profile.html" class="btn btn-light btn-sm me-2">
+                Profile
+            </a>
+
+            <button onclick="logout()" class="btn btn-danger btn-sm">
+                Logout
+            </button>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <div class="card shadow border-0">
+        <div class="card-body">
+
+            <h4>Create Post</h4>
+
+            <textarea
+                id="content"
+                class="form-control"
+                rows="4"
+                placeholder="What's on your mind today?"
+            ></textarea>
+
+            <button
+                onclick="createPost()"
+                class="btn btn-primary mt-3"
+            >
+                Post
+            </button>
+
+        </div>
+    </div>
+
+    <div id="posts"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
